@@ -1,10 +1,10 @@
 # Pet Peeve Obliterator (v1.1)
 
-A cathartic, 100-level browser and installable PWA stress-reliever arcade game. Blast **205 everyday annoyances**—from *The Annoying Coworker*, *Talking in Baby Voice*, and *Redrawing the Same Line and Not Getting It Right* to 40+ school nuisances and *Want to Speak to the Manager*—using **35 heavy & silly weapons**, from pebbles and water guns to glitter bombs, giant cheese wheels, unicorn stampedes, and tactical nukes.
+A cathartic, 200-level browser and installable PWA stress-reliever arcade game. Blast **205 everyday annoyances**—from *The Annoying Coworker*, *Talking in Baby Voice*, and *Redrawing the Same Line and Not Getting It Right* to 40+ school nuisances and *Want to Speak to the Manager*—using **35 heavy & silly weapons**, from pebbles and water guns to glitter bombs, giant cheese wheels, unicorn stampedes, and tactical nukes.
 
 ## Game Modes
 
-- **100-Level Campaign:** Reach each level's **total hit quota** and hit **at least one of every required annoyance icon** before the timer (shifting from green → yellow → flashing red) runs out. Watch your aim—3 consecutive misses cost **-1 second** and flash the screen red. Every 10th level features a **Chapter Boss** with its own special attacks and synthesized boss soundtrack.
+- **200-Level Campaign:** Reach each level's **total hit quota** and hit **at least one of every required annoyance icon** before the timer (shifting from green → yellow → flashing red) runs out. Watch your aim—3 consecutive misses cost **-1 second** and flash the screen red. Every 10th level features a **Chapter Boss** with its own special attacks and synthesized boss soundtrack.
 - **⚔️ Endless Boss Rush:** Fight all 10 Chapter Bosses back-to-back on a countdown timer (+12s per boss KO). Each loop repeats the roster with tougher, faster bosses until time runs out, saving your **Top 5 High Scores**.
 - **🦖 No Internet (Unbeatable Boss):** Take on the unbeatable *No Internet* boss in a timed survival challenge and climb the **Top 5 Survival Time & Damage Scoreboard**.
 - **🧘 Free Vent Sandbox:** No timer—spawn **multiple bosses at once**, unleash **Chaos Waves (+15)**, cycle through all **10 illustrated environments**, and test any unlocked weapon freely.
